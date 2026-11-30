@@ -13,7 +13,7 @@ export default function Contact() {
     <section className="flex w-full items-center justify-center px-3 py-12 md:px-0">
       <div className="flex w-full max-w-[600px] flex-col gap-6">
         <div className="flex w-full flex-col gap-2">
-          <h2 className="font-serif text-[28px] font-normal leading-[120%] tracking-[0em] text-foreground">
+          <h2 className="font-serif text-[28px] font-normal leading-[120%] tracking-[0em] text-[#016DFD]">
             Let&apos;s Connect
           </h2>
           <p className="font-sans text-[16px] font-normal leading-[140%] tracking-[-0.01em] text-muted">
@@ -34,7 +34,7 @@ export default function Contact() {
               placeholder="Enter your full name"
               value={name}
               onChange={(e) => setName(e.target.value)}
-              className="w-full rounded-lg border border-[#dedee7] bg-[#f2f2f7] px-4 py-3 font-sans text-[16px] font-normal leading-[140%] tracking-[-0.01em] text-foreground outline-none placeholder:text-muted"
+              className="w-full rounded-lg border border-[#c5dcff] bg-[#f3f8ff] px-4 py-3 font-sans text-[16px] font-normal leading-[140%] tracking-[-0.01em] text-foreground outline-none placeholder:text-muted"
             />
           </label>
 
@@ -46,7 +46,7 @@ export default function Contact() {
               placeholder="Enter your email address"
               value={email}
               onChange={(e) => setEmail(e.target.value)}
-              className="w-full rounded-lg border border-[#dedee7] bg-[#f2f2f7] px-4 py-3 font-sans text-[16px] font-normal leading-[140%] tracking-[-0.01em] text-foreground outline-none placeholder:text-muted"
+              className="w-full rounded-lg border border-[#c5dcff] bg-[#f3f8ff] px-4 py-3 font-sans text-[16px] font-normal leading-[140%] tracking-[-0.01em] text-foreground outline-none placeholder:text-muted"
             />
           </label>
 
@@ -58,14 +58,14 @@ export default function Contact() {
               value={message}
               onChange={(e) => setMessage(e.target.value)}
               rows={5}
-              className="w-full resize-none rounded-lg border border-[#dedee7] bg-[#f2f2f7] px-4 py-3 font-sans text-[16px] font-normal leading-[140%] tracking-[-0.01em] text-foreground outline-none placeholder:text-muted"
+              className="w-full resize-none rounded-lg border border-[#c5dcff] bg-[#f3f8ff] px-4 py-3 font-sans text-[16px] font-normal leading-[140%] tracking-[-0.01em] text-foreground outline-none placeholder:text-muted"
             />
           </label>
 
           <button
             type="submit"
             disabled={!filled}
-            className="inline-flex h-11 w-full cursor-pointer items-center justify-center rounded-full border border-muted bg-muted px-6 font-sans text-[16px] font-medium leading-[140%] tracking-[-0.01em] text-white shadow-[0_1px_1px_0.05px_rgba(28,28,30,0.24),inset_0_2px_0_0_rgba(255,255,255,0.1),inset_0_8px_16px_0_rgba(255,255,255,0.16)] transition-all enabled:border-[#1c1c1e] enabled:bg-[#1c1c1e] enabled:hover:opacity-90 disabled:opacity-70"
+            className="inline-flex h-11 w-full cursor-pointer items-center justify-center rounded-full border border-[#9ec4ff] bg-[#9ec4ff] px-6 font-sans text-[16px] font-medium leading-[140%] tracking-[-0.01em] text-white shadow-[0_1px_1px_0.05px_rgba(1,109,253,0.28),inset_0_2px_0_0_rgba(255,255,255,0.16),inset_0_8px_16px_0_rgba(255,255,255,0.18)] transition-all enabled:border-[#016DFD] enabled:bg-[#016DFD] enabled:hover:opacity-90 disabled:opacity-70"
           >
             Start project
           </button>

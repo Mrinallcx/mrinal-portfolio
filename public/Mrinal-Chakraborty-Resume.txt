@@ -1,0 +1,71 @@
+MRINAL CHAKRABORTY
+Senior Product Engineer
+Gurugram, Haryana, India
+Open to on-site, hybrid, and remote | Available to join immediately
+Phone: +91 8811837252
+Email: aiengineer.mrinal@gmail.com
+LinkedIn: https://www.linkedin.com/in/uxmrinal/
+X: https://x.com/mrin_ai
+
+PROFESSIONAL SUMMARY
+Senior Product Engineer with 7 years of experience. Built and shipped 30+ production-grade products across UX, AI, and web. Builds AI products from 0 to 100, turning ideas into real users and revenue. Shipped 5 projects at LCX that brought in more than $100K in transaction volume, with 1M+ users across the platforms. Seeking a Senior Product Engineer role to take a product from idea to launch, combining design and engineering.
+
+PROFESSIONAL EXPERIENCE
+
+Senior Product Engineer
+Toto Finance | March 2026 – Present
+- Designed and developed Toto Finance's new digital experience, supporting its transition to RWA and critical mineral tokenization.
+- Designed and developed 50+ pages across product platforms, websites, and admin dashboards.
+- Built admin panels and internal tools using React, Next.js, TypeScript, and shadcn/ui.
+- Integrated frontend interfaces with backend services and APIs.
+- Used AI-assisted development tools, including Cursor and Lovable, to build production-ready products.
+
+Senior User Experience Designer
+Toto Finance | March 2025 – March 2026
+- Led end-to-end product design for tiamonds.com, including the marketplace, landing pages, and marketing website.
+- Established visual identities and design systems across evolving product brands.
+- Created marketing assets, social media creatives, campaign graphics, and promotional videos.
+- Improved digital experiences with a focus on usability, aesthetics, and engagement.
+
+Key impact
+Toto Finance
+- Contributed to the evolution of two product brands within the LCX ecosystem.
+- Supported a platform reaching approximately 300K monthly website visitors.
+- Contributed to product development and brand growth during its targeted $2M pre-seed fundraising phase.
+
+User Experience Designer
+LCX | April 2022 – March 2025
+- Shipped 5 projects that brought in more than $100K in transaction volume, with 1M+ users across the platforms.
+- Shipped PayAgent, noncustodial crypto payments for people, merchants, and autonomous software agents.
+- Shipped the PayAgent Merchant and AI Agent API for programmable payment verification and spending controls for registered autonomous agents.
+- Shipped LCX Chat, bringing live markets, crypto, and DeFi into one search with sourced answers, charts, and agent workflows for humans and AI.
+
+User Interface Designer
+Webbicles | June 2019 – December 2022
+- Designed user interfaces for production digital products.
+
+SELECTED PROJECTS
+
+PayAgent | Live | https://www.payagent.co/
+Noncustodial crypto payments for people, merchants, and autonomous software agents.
+
+PayAgent Merchant & AI Agent API | Live | https://www.payagent.co/docs
+Programmable payment verification and spending controls for registered autonomous agents.
+
+LCX Chat | Live | https://lcx.ai/chat
+Live markets, crypto, and DeFi in one search. Sourced answers, charts, and agent workflows for humans and AI.
+
+LCX F | In progress
+A finance-tuned language model on Qwen3.8 27B, trained on NASDAQ equities and crypto market data for research, analysis, and agent reasoning.
+
+Agent Harness for DEX | In progress
+Policy-aware runtime that lets autonomous agents discover liquidity, quote routes, and execute on Liberty DEX, with spend caps, guardrails, and auditable tool calls.
+
+Agentic Marketplace | In progress
+A unified catalog for agents to call finance, data, and model APIs from one balance, metered per request, with discovery, spend limits, and usage history.
+
+SKILLS
+Product Strategy, Product Thinking, Product Ownership, 0-to-1 Building, MVP Development, Product Growth, AI Product Development, AI Agents, Agentic Workflows, LLM Integration, Prompt Engineering, Generative AI, Product Design, UX/UI Design, Design Systems, Interaction Design, Rapid Prototyping
+
+TECHNICAL SKILLS
+Figma, Framer, Photoshop, Illustrator, Rive, Spline, Midjourney, Hugging Face, Runway, Krea, Higgsfield, Cursor, Lovable, Next.js, React, TypeScript, OpenAI, Gemini, LangChain, Vercel, GitHub, Node.js, shadcn/ui

@@ -48,7 +48,7 @@ export default function Testimonials() {
       className="flex w-full items-center justify-center px-3 py-12 md:px-0"
     >
       <div className="flex w-full max-w-[600px] flex-col gap-6">
-        <h2 className="font-serif text-[28px] font-normal leading-[120%] tracking-[0em] text-foreground">
+        <h2 className="font-serif text-[28px] font-normal leading-[120%] tracking-[0em] text-[#016DFD]">
           What Clients Say
         </h2>
 
@@ -90,7 +90,7 @@ export default function Testimonials() {
           </div>
 
           <div className="mt-6 flex items-center justify-center">
-            <div className="flex flex-row items-center rounded-full bg-[#c7c6db] px-1">
+            <div className="flex flex-row items-center rounded-full bg-[#016DFD] px-1">
               {testimonials.map((_, i) => (
                 <button
                   key={i}

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Instrument_Serif, Barlow } from "next/font/google";
 import "./globals.css";
+import { getSiteUrl } from "@/lib/site";
 
 const instrumentSerif = Instrument_Serif({
   variable: "--font-instrument-serif",
@@ -16,9 +17,10 @@ const barlow = Barlow({
 });
 
 export const metadata: Metadata = {
-  title: "Shokhnur Ruziev — UX/UI & Product Designer",
+  metadataBase: new URL(getSiteUrl()),
+  title: "Mrinal Chakraborty — Sr. Product Engineer",
   description:
-    "Designing software that looks great and works seamlessly together.",
+    "I build AI products from 0 to 100, turning ideas into real users and revenue.",
 };
 
 export default function RootLayout({

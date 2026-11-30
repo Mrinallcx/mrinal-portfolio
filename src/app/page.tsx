@@ -1,33 +1,34 @@
-import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
 import SelectedWorks from "@/components/SelectedWorks";
+import Skills from "@/components/Skills";
 import WorkExperience from "@/components/WorkExperience";
-import Services from "@/components/Services";
-import SimplePricing from "@/components/SimplePricing";
 import TechStack from "@/components/TechStack";
-import Progress from "@/components/Progress";
-import Testimonials from "@/components/Testimonials";
-import LatestInsights from "@/components/LatestInsights";
 import FAQs from "@/components/FAQs";
-import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
+import AgentProfile from "@/components/AgentProfile";
+import Navbar from "@/components/Navbar";
+import { ModeProvider, SiteView } from "@/components/SiteMode";
 
 export default function Home() {
   return (
-    <main className="flex flex-col items-center min-h-screen">
-      <Navbar />
-      <Hero />
-      <SelectedWorks />
-      <WorkExperience />
-      <Services />
-      <SimplePricing />
-      <TechStack />
-      <Progress />
-      <Testimonials />
-      <LatestInsights />
-      <FAQs />
-      <Contact />
-      <Footer />
-    </main>
+    <ModeProvider>
+      <main className="flex min-h-screen flex-col items-center pb-28">
+        <SiteView
+          human={
+            <>
+              <Hero />
+              <WorkExperience />
+              <SelectedWorks />
+              <Skills />
+              <TechStack />
+              <FAQs />
+              <Footer />
+            </>
+          }
+          agent={<AgentProfile />}
+        />
+        <Navbar />
+      </main>
+    </ModeProvider>
   );
 }

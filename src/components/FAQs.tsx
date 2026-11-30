@@ -4,38 +4,50 @@ import { useState } from "react";
 
 const faqs = [
   {
-    question: "What services do you offer?",
-    answer:
-      "We specialize in UI/UX design, Framer development, building design systems, and crafting strong brand identities.",
+    question: "When can I join?",
+    answer: "Immediately.",
   },
   {
-    question: "How long does a typical project take?",
-    answer:
-      "Project timelines depend on scope and complexity. Most projects are completed in 4-8 weeks.",
+    question: "What is my current salary and expected salary?",
+    answer: "24 LPA for both.",
   },
   {
-    question: "Can I see examples of your previous work?",
+    question: "How much experience do I have?",
     answer:
-      "Absolutely! Visit our projects section to view our portfolio.",
+      "7 years. I\u2019ve built and shipped 30+ production-grade products across UX, AI, and web.",
   },
   {
-    question: "Do you offer post-project support?",
+    question: "What did I ship at LCX?",
     answer:
-      "Yes, we provide ongoing support to ensure your project\u2019s success.",
+      "5 projects that brought in more than $100K in transaction volume, with 1M+ users across the platforms.",
   },
   {
-    question: "How do you handle revisions?",
+    question: "Where am I based?",
+    answer: "Gurugram, Haryana, India.",
+  },
+  {
+    question: "What kind of role am I looking for?",
     answer:
-      "Our packages include revisions. Additional changes may incur extra fees.",
+      "A Senior Product Engineer role where I can take a product from idea to launch, combining design and engineering.",
+  },
+  {
+    question: "Am I open to on-site, hybrid, or remote work?",
+    answer:
+      "Yes. I\u2019m open to on-site, hybrid, and remote. My recent roles have been on-site in Gurugram.",
+  },
+  {
+    question: "Where is my work and recommendations?",
+    answer:
+      "Selected projects are in the Best Work section. Recommendations are on my LinkedIn profile.",
   },
 ];
 
 function PlusIcon({ open }: { open: boolean }) {
   return (
     <div className="relative flex h-4 w-4 shrink-0 items-center justify-center">
-      <span className="absolute h-[2px] w-4 rounded-full bg-foreground" />
+      <span className="absolute h-[2px] w-4 rounded-full bg-[#016DFD]" />
       <span
-        className="absolute h-4 w-[2px] rounded-full bg-foreground transition-transform duration-300"
+        className="absolute h-4 w-[2px] rounded-full bg-[#016DFD] transition-transform duration-300"
         style={{ transform: open ? "rotate(90deg)" : "rotate(0deg)" }}
       />
     </div>
@@ -50,9 +62,9 @@ export default function FAQs() {
   };
 
   return (
-    <section className="flex w-full items-center justify-center px-3 py-12 md:px-0">
+    <section id="faq" className="flex w-full items-center justify-center px-3 py-12 md:px-0">
       <div className="flex w-full max-w-[600px] flex-col gap-4">
-        <h2 className="font-serif text-[28px] font-normal leading-[120%] tracking-[0em] text-foreground">
+        <h2 className="font-serif text-[28px] font-normal leading-[120%] tracking-[0em] text-[#016DFD]">
           FAQs
         </h2>
 
@@ -60,7 +72,7 @@ export default function FAQs() {
           {faqs.map((faq, i) => (
             <div
               key={faq.question}
-              className="rounded-lg border border-[#dedee7] bg-[#f2f2f7]"
+              className="rounded-lg border border-[#c5dcff] bg-white"
             >
               <button
                 onClick={() => toggle(i)}

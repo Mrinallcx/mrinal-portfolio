@@ -2,13 +2,17 @@
 
 @theme inline {
   --color-background: #ffffff;
-  --color-foreground: #1c1c1e;
-  --color-muted: #727275;
-  --color-available: #34c759;
-  --color-available-bg: rgba(52, 199, 89, 0.2);
-  --color-page-bg: #f2f2f7;
+  --color-foreground: #102033;
+  --color-muted: #5d7ea8;
+  --color-available: #016dfd;
+  --color-available-bg: rgba(1, 109, 253, 0.2);
+  --color-page-bg: #ffffff;
   --font-serif: var(--font-instrument-serif);
   --font-sans: var(--font-barlow);
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 body {
