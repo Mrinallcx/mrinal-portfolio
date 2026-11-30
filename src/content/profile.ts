@@ -154,6 +154,7 @@ const actions = [
   ["x", "https://x.com/mrin_ai"],
   ["email", "mailto:aiengineer.mrinal@gmail.com"],
   ["phone", "tel:+918811837252"],
+  ["github", "https://github.com/Mrinallcx"],
 ] as const;
 
 const rules = [
@@ -241,6 +242,7 @@ const actionLabels: Record<(typeof actions)[number][0], string> = {
   x: "X",
   email: "Email",
   phone: "Phone",
+  github: "GitHub",
 };
 
 export function buildLlmsTxt(siteUrl: string) {

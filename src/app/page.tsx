@@ -3,6 +3,7 @@ import SelectedWorks from "@/components/SelectedWorks";
 import Skills from "@/components/Skills";
 import WorkExperience from "@/components/WorkExperience";
 import TechStack from "@/components/TechStack";
+import GitHubActivity from "@/components/GitHubActivity";
 import FAQs from "@/components/FAQs";
 import Footer from "@/components/Footer";
 import AgentProfile from "@/components/AgentProfile";
@@ -21,6 +22,7 @@ export default function Home() {
               <SelectedWorks />
               <Skills />
               <TechStack />
+              <GitHubActivity />
               <FAQs />
               <Footer />
             </>
