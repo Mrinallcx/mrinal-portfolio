@@ -14,6 +14,7 @@ PROFESSIONAL EXPERIENCE
 
 Senior Product Engineer
 Toto Finance | March 2026 – Present
+- Led 2 designers for the past year at Toto Finance and LCX.
 - Designed and developed Toto Finance's new digital experience, supporting its transition to RWA and critical mineral tokenization.
 - Designed and developed 50+ pages across product platforms, websites, and admin dashboards.
 - Built admin panels and internal tools using React, Next.js, TypeScript, and shadcn/ui.
@@ -35,6 +36,7 @@ Toto Finance
 
 User Experience Designer
 LCX | April 2022 – March 2025
+- Led 2 designers for the past year at LCX and Toto Finance.
 - Shipped 5 projects that brought in more than $100K in transaction volume, with 1M+ users across the platforms.
 - Shipped PayAgent, noncustodial crypto payments for people, merchants, and autonomous software agents.
 - Shipped the PayAgent Merchant and AI Agent API for programmable payment verification and spending controls for registered autonomous agents.
@@ -65,7 +67,7 @@ Agentic Marketplace | In progress
 A unified catalog for agents to call finance, data, and model APIs from one balance, metered per request, with discovery, spend limits, and usage history.
 
 SKILLS
-Product Strategy, Product Thinking, Product Ownership, 0-to-1 Building, MVP Development, Product Growth, AI Product Development, AI Agents, Agentic Workflows, LLM Integration, Prompt Engineering, Generative AI, Product Design, UX/UI Design, Design Systems, Interaction Design, Rapid Prototyping, Customer Centricity, Prioritization, Resilience, Team Management, Strategic Thinking, Agile Methodology, Motion Design, Cascading Style Sheets (CSS), Design Thinking, Information Architecture, Invision (Design Software), Micro-interactions, Motion Prototyping, Prototyping, Typography & Visual Craft, Usability, Usability Testing, User Experience (UX), User Flows, User Interface (UI), User Research, User-Centered Design, Visual Design, Wireframing
+Product Strategy, Product Thinking, Product Ownership, 0-to-1 Building, MVP Development, Product Growth, AI Product Development, AI Agents, Agentic Workflows, LLM Integration, Prompt Engineering, Generative AI, Product Design, UX/UI Design, Design Systems, Interaction Design, Rapid Prototyping, Customer Centricity, Prioritization, Resilience, Team Management, Strategic Thinking, Agile Methodology, Motion Design, Cascading Style Sheets (CSS), Design Thinking, Information Architecture, Invision (Design Software), Micro-interactions, Motion Prototyping, Prototyping, Typography & Visual Craft, Usability, Usability Testing, User Experience (UX), User Flows, User Interface (UI), User Research, User-Centered Design, Visual Design, Wireframing, WCAG, FigJam, Miro
 
 TECHNICAL SKILLS
-Figma, Framer, Photoshop, Illustrator, Rive, Spline, Midjourney, Hugging Face, Runway, Krea, Higgsfield, Cursor, Lovable, Next.js, React, TypeScript, OpenAI, Gemini, LangChain, Vercel, GitHub, Node.js, shadcn/ui
+Figma, FigJam, Miro, Framer, Photoshop, Illustrator, Rive, Spline, Midjourney, Hugging Face, Runway, Krea, Higgsfield, Cursor, Lovable, Next.js, React, TypeScript, OpenAI, Gemini, LangChain, Vercel, GitHub, Node.js, shadcn/ui

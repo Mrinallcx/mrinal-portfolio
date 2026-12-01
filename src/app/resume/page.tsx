@@ -49,10 +49,15 @@ const skills = [
   "User-Centered Design",
   "Visual Design",
   "Wireframing",
+  "WCAG",
+  "FigJam",
+  "Miro",
 ];
 
 const tools = [
   "Figma",
+  "FigJam",
+  "Miro",
   "Framer",
   "Photoshop",
   "Illustrator",
@@ -179,6 +184,9 @@ export default function ResumePage() {
             </p>
             <ul className="mt-1 list-disc pl-5 font-sans text-[15px] leading-[160%]">
               <li>
+                Led 2 designers for the past year at Toto Finance and LCX.
+              </li>
+              <li>
                 Designed and developed Toto Finance&apos;s new digital
                 experience, supporting its transition to RWA and critical
                 mineral tokenization.
@@ -257,6 +265,7 @@ export default function ResumePage() {
               LCX · April 2022 – March 2025
             </p>
             <ul className="mt-1 list-disc pl-5 font-sans text-[15px] leading-[160%]">
+              <li>Led 2 designers for the past year at LCX and Toto Finance.</li>
               <li>
                 Shipped 5 projects that brought in more than $100K in
                 transaction volume, with 1M+ users across the platforms.
