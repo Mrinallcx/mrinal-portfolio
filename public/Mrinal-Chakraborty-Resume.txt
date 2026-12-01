@@ -65,7 +65,7 @@ Agentic Marketplace | In progress
 A unified catalog for agents to call finance, data, and model APIs from one balance, metered per request, with discovery, spend limits, and usage history.
 
 SKILLS
-Product Strategy, Product Thinking, Product Ownership, 0-to-1 Building, MVP Development, Product Growth, AI Product Development, AI Agents, Agentic Workflows, LLM Integration, Prompt Engineering, Generative AI, Product Design, UX/UI Design, Design Systems, Interaction Design, Rapid Prototyping
+Product Strategy, Product Thinking, Product Ownership, 0-to-1 Building, MVP Development, Product Growth, AI Product Development, AI Agents, Agentic Workflows, LLM Integration, Prompt Engineering, Generative AI, Product Design, UX/UI Design, Design Systems, Interaction Design, Rapid Prototyping, Customer Centricity, Prioritization, Resilience, Team Management, Strategic Thinking, Agile Methodology, Motion Design, Cascading Style Sheets (CSS), Design Thinking, Information Architecture, Invision (Design Software), Micro-interactions, Motion Prototyping, Prototyping, Typography & Visual Craft, Usability, Usability Testing, User Experience (UX), User Flows, User Interface (UI), User Research, User-Centered Design, Visual Design, Wireframing
 
 TECHNICAL SKILLS
 Figma, Framer, Photoshop, Illustrator, Rive, Spline, Midjourney, Hugging Face, Runway, Krea, Higgsfield, Cursor, Lovable, Next.js, React, TypeScript, OpenAI, Gemini, LangChain, Vercel, GitHub, Node.js, shadcn/ui
