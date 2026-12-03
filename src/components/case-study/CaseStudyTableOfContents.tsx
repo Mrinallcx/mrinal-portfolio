@@ -17,18 +17,7 @@ export default function CaseStudyTableOfContents({
       <p className="mb-2 font-sans text-[13px] font-medium uppercase tracking-wide text-muted">
         {title}
       </p>
-      <div className="hidden flex-col gap-2 md:flex">
-        {items.map(({ id, label }) => (
-          <a
-            key={id}
-            href={`#${id}`}
-            className="font-sans text-[14px] leading-[140%] text-[#016DFD] no-underline hover:underline"
-          >
-            {label}
-          </a>
-        ))}
-      </div>
-      <div className="flex gap-2 overflow-x-auto pb-1 md:hidden [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+      <div className="flex gap-2 overflow-x-auto pb-1 [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
         {items.map(({ id, label }) => (
           <a
             key={id}
