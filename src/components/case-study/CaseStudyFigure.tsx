@@ -3,8 +3,6 @@
 import Image from "next/image";
 import { useCaseStudyLightbox } from "@/components/case-study/CaseStudyLightbox";
 
-const BASE = "/case-studies/payagent";
-
 export type FigureVariant = "default" | "diagram" | "small" | "wide";
 
 export function CaseStudyFigure({
@@ -14,6 +12,7 @@ export function CaseStudyFigure({
   variant = "default",
   wide = false,
   clickable = true,
+  imageBase = "/case-studies/payagent",
 }: {
   file: string;
   alt: string;
@@ -21,9 +20,10 @@ export function CaseStudyFigure({
   variant?: FigureVariant;
   wide?: boolean;
   clickable?: boolean;
+  imageBase?: string;
 }) {
   const { open } = useCaseStudyLightbox();
-  const src = `${BASE}/${file}`;
+  const src = `${imageBase}/${file}`;
 
   const isDiagram = variant === "diagram";
   const isSmall = variant === "small";
@@ -98,10 +98,12 @@ export function CaseStudyFigurePair({
   files,
   alt,
   caption,
+  imageBase = "/case-studies/payagent",
 }: {
   files: [string, string];
   alt: [string, string];
   caption: string;
+  imageBase?: string;
 }) {
   const { open } = useCaseStudyLightbox();
 
@@ -109,7 +111,7 @@ export function CaseStudyFigurePair({
     <figure className="my-8 flex flex-col gap-2">
       <div className="grid w-full grid-cols-1 gap-4 sm:grid-cols-2">
         {files.map((file, i) => {
-          const src = `${BASE}/${file}`;
+          const src = `${imageBase}/${file}`;
           return (
             <button
               key={file}

@@ -7,7 +7,7 @@ import {
 export default function PayAgentCaseStudy() {
   return (
     <CaseStudyPage toc={[...PAYAGENT_TOC]}>
-      <PayAgentCaseStudyBody variant="product" />
+      <PayAgentCaseStudyBody />
     </CaseStudyPage>
   );
 }

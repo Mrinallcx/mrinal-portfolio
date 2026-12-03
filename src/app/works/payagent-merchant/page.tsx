@@ -2,7 +2,7 @@ import PayAgentMerchantCaseStudy from "@/components/case-study/payagent-merchant
 import type { Metadata } from "next";
 
 const intro =
-  "I replaced copy-pasting wallet addresses with a 3-step payment link, then grew it into payment rails for AI agents: 10,000+ users and $3.6M in payments, most of it by AI agents, in 11 months, designed and built by me end to end.";
+  "AI agents have moved $3.5M across 126,000+ transactions on payment rails I designed, and every payment ran inside rules its owner set.";
 
 export const metadata: Metadata = {
   title: "PayAgent Merchant & AI Agent API case study: Mrinal Chakraborty",
@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "PayAgent Merchant & AI Agent API case study: Mrinal Chakraborty",
     description: intro,
-    images: [{ url: "/case-studies/payagent/01-hero-dashboard.png" }],
+    images: [{ url: "/case-studies/payagent-merchant/01-agent-policy.png" }],
   },
 };
 

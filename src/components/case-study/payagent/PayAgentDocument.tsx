@@ -60,11 +60,7 @@ export const PAYAGENT_TOC = [
   { id: "reflection", label: "Reflection" },
 ] as const;
 
-export function PayAgentCaseStudyBody({
-  variant = "product",
-}: {
-  variant?: "product" | "merchant";
-}) {
+export function PayAgentCaseStudyBody() {
   return (
     <>
       <header className="mb-10 flex flex-col gap-4">
@@ -194,7 +190,8 @@ export function PayAgentCaseStudyBody({
           </li>
         </CaseStudyList>
         <CaseStudyBody>
-          <strong>I designed directly in code, not in Figma.</strong> That kept
+          <strong>I designed directly in code, not in Figma.</strong>{" "}
+          That kept
           design and build in one loop and let me test with real wallets and real
           data. The tradeoff: fewer static design files to show here, so this
           case study leans on live screens and version history.
@@ -284,11 +281,13 @@ export function PayAgentCaseStudyBody({
             The fear is about making a mistake, not about the technology.
           </li>
           <li>
-            <strong>A raw address carries no identity.</strong> Payers want to know
+            <strong>A raw address carries no identity.</strong>{" "}
+            Payers want to know
             who they are paying before they pay.
           </li>
           <li>
-            <strong>Payments have no &quot;one link&quot;.</strong> Linktree gives
+            <strong>Payments have no &quot;one link&quot;.</strong>{" "}
+            Linktree gives
             people one link for their pages and Calendly one for bookings.
             Nothing gives one link for getting paid in crypto, fiat or local
             currency.
@@ -390,18 +389,21 @@ export function PayAgentCaseStudyBody({
           The payer should never have to touch an address.
         </CaseStudyLead>
         <CaseStudyBody>
-          <strong>Decision:</strong> the receiver creates a link that already
+          <strong>Decision:</strong>{" "}
+          the receiver creates a link that already
           holds the network, token, amount and expiry. The payer opens it and
           pays. There is nothing to copy, so there is nothing to get wrong.
         </CaseStudyBody>
         <CaseStudyBody>
-          <strong>Three steps, on purpose.</strong> Pick a network, enter an
+          <strong>Three steps, on purpose.</strong>{" "}
+          Pick a network, enter an
           amount, set an expiry, create. I designed and shipped this in 15 days.
           Every choice the payer could get wrong is made once, by the person who
           knows the answer: the receiver.
         </CaseStudyBody>
         <CaseStudyBody>
-          <strong>Cost:</strong> the receiver has to sign up and connect a wallet
+          <strong>Cost:</strong>{" "}
+          the receiver has to sign up and connect a wallet
           first. That one-time setup is what removes the risk for every payer
           after.
         </CaseStudyBody>
@@ -432,7 +434,8 @@ export function PayAgentCaseStudyBody({
         />
         <div className="hidden" aria-hidden data-video-placeholder />
         <CaseStudyBody>
-          <strong>Result:</strong> about 2,000 users and 5,000 payment links in
+          <strong>Result:</strong>{" "}
+          about 2,000 users and 5,000 payment links in
           V1, mostly from the LCX community.
         </CaseStudyBody>
       </CaseStudySection>
@@ -444,7 +447,8 @@ export function PayAgentCaseStudyBody({
           trust the person behind it.
         </CaseStudyLead>
         <CaseStudyBody>
-          <strong>Decision:</strong> in V3, every user adds and verifies a wallet
+          <strong>Decision:</strong>{" "}
+          in V3, every user adds and verifies a wallet
           for each network. Every payment link and profile then shows the payer:
         </CaseStudyBody>
         <CaseStudyList>
@@ -462,13 +466,15 @@ export function PayAgentCaseStudyBody({
           person?&quot;, a question anyone can answer.
         </CaseStudyBody>
         <CaseStudyBody>
-          <strong>Why these networks:</strong> Ethereum for everyday payments, and
+          <strong>Why these networks:</strong>{" "}
+          Ethereum for everyday payments, and
           Base and Solana because they are the most active networks for agent
           payments. Sepolia is there for testing. More networks are coming in
           later versions.
         </CaseStudyBody>
         <CaseStudyBody>
-          <strong>Profile payments</strong> build on this. A freelancer shares one
+          <strong>Profile payments</strong>{" "}
+          build on this. A freelancer shares one
           profile link that always reaches their verified wallet on the right
           network. It&apos;s the start of a bigger idea: Linktree and Calendly each
           give people one link, and PayAgent does the same for getting paid.
@@ -554,6 +560,7 @@ export function PayAgentCaseStudyBody({
         <CaseStudyFigure
           file="17-diagram-compliance-engine.png"
           alt="Diagram: owner sets and approves a mandate; the compliance engine checks each agent payment; inside the mandate it pays with no prompt; over the approval amount it is paused until the owner approves or declines"
+          caption="How the compliance engine handles an agent payment: inside the mandate it pays, over the approval amount it waits for the owner."
           variant="diagram"
         />
         <CaseStudyBody>
@@ -561,7 +568,8 @@ export function PayAgentCaseStudyBody({
           inside it never interrupt anyone; larger ones wait for the owner.
         </CaseStudyBody>
         <CaseStudyBody>
-          <strong>Three answers, and it fails closed.</strong> Every agent payment
+          <strong>Three answers, and it fails closed.</strong>{" "}
+          Every agent payment
           gets one of three answers: allowed, denied, or approval required. An
           agent with no active policy can&apos;t create links or pay at all.
         </CaseStudyBody>
@@ -584,7 +592,8 @@ export function PayAgentCaseStudyBody({
             $10,000 or more must be confirmed on purpose.
           </li>
           <li>
-            <strong>Every decision is recorded</strong> in an audit trail.
+            <strong>Every decision is recorded</strong>{" "}
+            in an audit trail.
           </li>
         </CaseStudyList>
         <CaseStudyFigure
@@ -593,17 +602,29 @@ export function PayAgentCaseStudyBody({
           caption={`Fail closed: a new agent starts blocked with "Needs a policy" (left). Once the owner sets one, it's ready, and its limits show at a glance (right).`}
         />
         <CaseStudyFigure
+          file="19-agent-policy.png"
+          alt="Agent policy screen with spend limits, networks, tokens, permissions and a human approval toggle"
+          caption="The mandate, on one screen: spend limits in USD, allowed networks and tokens, what the agent may do, and an optional approval threshold."
+        />
+        <CaseStudyFigure
           file="20-approvals-audit-trail.png"
           alt="Pending approvals queue and audit trail of policy decisions"
           caption="Larger payments wait in a queue for the owner, and every policy change is logged."
         />
+        <CaseStudyFigure
+          file="21-compliance-error-codes.png"
+          alt="API error codes for compliance decisions such as NO_ACTIVE_POLICY, DAILY_CAP_EXCEEDED and APPROVAL_REQUIRED"
+          caption="The same rules, designed for developers: each denial returns a clear code that says exactly which rule stopped the payment."
+        />
         <CaseStudyBody>
-          <strong>The owner keeps the keys.</strong> Private keys stay on the
+          <strong>The owner keeps the keys.</strong>{" "}
+          Private keys stay on the
           owner&apos;s device. PayAgent holds nothing; we only provide the payment
           rails.
         </CaseStudyBody>
         <CaseStudyBody>
-          <strong>Result:</strong> 100+ business agents registered. The engine has
+          <strong>Result:</strong>{" "}
+          100+ business agents registered. The engine has
           stopped about 5,000 to 7,000 payments that went over a limit. Each one
           was stopped before any money moved.
         </CaseStudyBody>
@@ -618,18 +639,17 @@ export function PayAgentCaseStudyBody({
           caption="Paying from a chat follows the same rule: ChatGPT gets access only after the owner approves it, can be revoked at any time, and never receives keys."
           variant="small"
         />
-        {variant === "product" ? (
-          <CaseStudyBody>
-            <strong>Want the full story of the agent payments API?</strong> Read the{" "}
-            <Link
-              href="/works/payagent-merchant"
-              className="text-[#016DFD] no-underline hover:underline"
-            >
-              Merchant &amp; AI Agent API case study
-            </Link>
-            .
-          </CaseStudyBody>
-        ) : null}
+        <CaseStudyBody>
+          <strong>Want the full story of the agent payments API?</strong>{" "}
+          Read the{" "}
+          <Link
+            href="/works/payagent-merchant"
+            className="text-[#016DFD] no-underline hover:underline"
+          >
+            Merchant &amp; AI Agent API case study
+          </Link>
+          .
+        </CaseStudyBody>
       </CaseStudySection>
 
       <CaseStudySection>
@@ -809,7 +829,8 @@ export function PayAgentCaseStudyBody({
           AI tools wrote most of the code, so my time shifted from producing
           screens to judging them. I decided what to build, reviewed every change
           and tested it with real funds.{" "}
-          <strong>Taste, scope and testing became the job.</strong> Speed was no
+          <strong>Taste, scope and testing became the job.</strong>{" "}
+          Speed was no
           longer the limit; deciding what deserved to exist was.
         </CaseStudyBody>
         <p className="font-sans text-[16px] font-medium leading-[160%] text-foreground">
@@ -833,7 +854,7 @@ export function PayAgentCaseStudyBody({
 
       <CaseStudyHr />
 
-      <PayAgentCaseStudyFooter variant={variant} />
+      <PayAgentCaseStudyFooter />
     </>
   );
 }

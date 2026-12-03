@@ -1,17 +1,17 @@
 import CaseStudyPage from "@/components/case-study/CaseStudyPage";
 import {
-  PAYAGENT_TOC,
-  PayAgentCaseStudyBody,
-} from "@/components/case-study/payagent/PayAgentDocument";
+  PAYAGENT_MERCHANT_TOC,
+  PayAgentMerchantCaseStudyBody,
+} from "@/components/case-study/payagent-merchant/PayAgentMerchantDocument";
 
 export default function PayAgentMerchantCaseStudy() {
   return (
     <CaseStudyPage
       backHref="/works/payagent"
-      backLabel="← PayAgent case study"
-      toc={[...PAYAGENT_TOC]}
+      backLabel="← Main PayAgent case study"
+      toc={[...PAYAGENT_MERCHANT_TOC]}
     >
-      <PayAgentCaseStudyBody variant="merchant" />
+      <PayAgentMerchantCaseStudyBody />
     </CaseStudyPage>
   );
 }

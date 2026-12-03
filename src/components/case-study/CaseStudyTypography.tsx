@@ -1,3 +1,20 @@
+export function CaseStudyH3({
+  id,
+  children,
+}: {
+  id?: string;
+  children: React.ReactNode;
+}) {
+  return (
+    <h3
+      id={id}
+      className="mt-6 font-sans text-[18px] font-medium leading-[150%] text-foreground first:mt-0"
+    >
+      {children}
+    </h3>
+  );
+}
+
 export function CaseStudyH2({
   id,
   children,
