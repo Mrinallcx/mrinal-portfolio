@@ -7,7 +7,9 @@ const projects = [
     description:
       "Noncustodial crypto payments for people, merchants, and autonomous software agents.",
     image: "/works/payagent.jpg",
-    href: "https://www.payagent.co/",
+    href: "/works/payagent",
+    caseStudy: true,
+    liveHref: "https://www.payagent.co/",
   },
   {
     category: "Agent commerce",
@@ -15,7 +17,9 @@ const projects = [
     description:
       "Programmable payment verification and spending controls for registered autonomous agents.",
     image: "/works/payagent-merchant-api.jpg",
-    href: "https://www.payagent.co/docs",
+    href: "/works/payagent-merchant",
+    caseStudy: true,
+    liveHref: "https://www.payagent.co/docs",
   },
   {
     category: "Conversational AI",
@@ -84,12 +88,15 @@ export default function SelectedWorks() {
       </h2>
 
       <div className="flex flex-col gap-8">
-        {projects.map((project) => (
+        {projects.map((project) => {
+          const internal = !project.href.startsWith("http");
+          return (
           <a
             key={project.title}
             href={project.href}
-            target="_blank"
-            rel="noopener noreferrer"
+            {...(internal
+              ? {}
+              : { target: "_blank", rel: "noopener noreferrer" })}
             className="group flex flex-col gap-3 cursor-pointer w-full"
           >
             <div className="relative w-full aspect-[2/1] overflow-hidden rounded-lg bg-[#e8f2ff]">
@@ -113,9 +120,15 @@ export default function SelectedWorks() {
                 <p className="font-sans text-[16px] font-normal leading-[140%] tracking-[-0.01em] text-muted">
                   {project.description}
                 </p>
-                <p className="font-sans text-[14px] font-normal leading-[140%] tracking-[-0.01em] text-muted">
-                  Coming soon
-                </p>
+                {"caseStudy" in project && project.caseStudy ? (
+                  <p className="font-sans text-[14px] font-normal leading-[140%] tracking-[-0.01em] text-[#016DFD]">
+                    Read case study
+                  </p>
+                ) : (
+                  <p className="font-sans text-[14px] font-normal leading-[140%] tracking-[-0.01em] text-muted">
+                    Coming soon
+                  </p>
+                )}
               </div>
 
               {/* Arrow with slide animation */}
@@ -129,7 +142,8 @@ export default function SelectedWorks() {
               </div>
             </div>
           </a>
-        ))}
+        );
+        })}
       </div>
     </section>
   );

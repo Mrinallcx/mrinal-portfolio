@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Instrument_Serif, Barlow } from "next/font/google";
+import Navbar from "@/components/Navbar";
 import "./globals.css";
 import { getSiteUrl } from "@/lib/site";
 
@@ -56,7 +57,10 @@ export default function RootLayout({
       lang="en"
       className={`${instrumentSerif.variable} ${barlow.variable} antialiased`}
     >
-      <body className="min-h-screen">{children}</body>
+      <body className="min-h-screen pb-28">
+        {children}
+        <Navbar />
+      </body>
     </html>
   );
 }

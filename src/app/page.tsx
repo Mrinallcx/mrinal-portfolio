@@ -7,13 +7,12 @@ import GitHubActivity from "@/components/GitHubActivity";
 import FAQs from "@/components/FAQs";
 import Footer from "@/components/Footer";
 import AgentProfile from "@/components/AgentProfile";
-import Navbar from "@/components/Navbar";
 import { ModeProvider, SiteView } from "@/components/SiteMode";
 
 export default function Home() {
   return (
     <ModeProvider>
-      <main className="flex min-h-screen flex-col items-center pb-28">
+      <main className="flex min-h-screen flex-col items-center">
         <SiteView
           human={
             <>
@@ -29,7 +28,6 @@ export default function Home() {
           }
           agent={<AgentProfile />}
         />
-        <Navbar />
       </main>
     </ModeProvider>
   );

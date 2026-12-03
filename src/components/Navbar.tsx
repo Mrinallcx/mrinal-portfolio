@@ -1,17 +1,18 @@
 const links = [
-  { label: "About", href: "#hero", external: false },
-  { label: "Works", href: "#works", external: false },
+  { label: "About", href: "/#hero", external: false },
+  { label: "Works", href: "/#works", external: false },
   {
     label: "Review",
     href: "https://www.linkedin.com/in/uxmrinal/details/recommendations/?detailScreenTabIndex=0",
     external: true,
   },
-  { label: "FAQ", href: "#faq", external: false },
+  { label: "FAQ", href: "/#faq", external: false },
+  // { label: "Hobby", href: "/hobby", external: false },
 ];
 
 export default function Navbar() {
   return (
-    <div className="fixed bottom-6 left-1/2 z-50 -translate-x-1/2">
+    <div className="fixed bottom-6 left-1/2 z-50 -translate-x-1/2 print:hidden">
       <nav className="flex flex-row items-center gap-1 rounded-full border border-[#c5dcff] bg-white px-2 py-1.5 shadow-sm">
         <div className="flex flex-row items-center">
           {links.map((link) => (
