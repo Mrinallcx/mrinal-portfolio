@@ -20,7 +20,30 @@ export const metadata: Metadata = {
   metadataBase: new URL(getSiteUrl()),
   title: "Mrinal Chakraborty — Sr. Product Engineer",
   description:
-    "I build AI products from 0 to 100, turning ideas into real users and revenue.",
+    "Design, build, and ship AI products from 0 to 100 that get real users and revenue. AI products, agent experiences, crypto and Web3, product design.",
+  openGraph: {
+    type: "website",
+    locale: "en_IN",
+    siteName: "Mrinal Chakraborty",
+    title: "Mrinal Chakraborty — Sr. Product Engineer",
+    description:
+      "Design, build, and ship AI products from 0 to 100 that get real users and revenue.",
+    images: [
+      {
+        url: "/og-image.jpg",
+        width: 1024,
+        height: 576,
+        alt: "Mrinal Chakraborty — Design, build, and ship AI products from 0 to 100",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Mrinal Chakraborty — Sr. Product Engineer",
+    description:
+      "Design, build, and ship AI products from 0 to 100 that get real users and revenue.",
+    images: ["/og-image.jpg"],
+  },
 };
 
 export default function RootLayout({
