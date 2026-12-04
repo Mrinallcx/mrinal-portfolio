@@ -45,6 +45,9 @@ export const metadata: Metadata = {
       "Design, build, and ship AI products from 0 to 100 that get real users and revenue.",
     images: ["/og-image.jpg"],
   },
+  verification: {
+    google: "_IfbCW61jz2-0bRSe3c0aHVpYHFBhzTYawvGVgYrd0M",
+  },
 };
 
 export default function RootLayout({
